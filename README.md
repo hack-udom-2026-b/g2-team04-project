@@ -2,7 +2,7 @@
 
 เว็บไซต์ Static Website ภาษาไทยสำหรับแพลตฟอร์มฟิตเนสออนไลน์ "FITPULSE THAILAND" โปรเจกต์ของทีม G2 (Hackathon Camp) สร้างด้วย HTML, CSS และ JavaScript ล้วน ไม่ใช้เฟรมเวิร์ก ไม่มี build step และพร้อมนำไป deploy บน GitHub Pages ได้ทันที
 
-เว็บออนไลน์ (Cloudflare): https://hack-g2-team04-project.hack-udom-2026.workers.dev
+เว็บออนไลน์ (Cloudflare): https://hack-g2-team04-project.hack-udom-2026-b.workers.dev
 
 ## ฟีเจอร์หลัก
 
